@@ -11,7 +11,6 @@
 
 | Method | Path                                                    | 설명                   | Request                                           | Response                                                         |
 | ------ | ------------------------------------------------------- | ---------------------- | ------------------------------------------------- | ---------------------------------------------------------------- |
-| GET    | `/api/v1/users`                                         | 사용자 목록 조회        | `?role=부서장` 등                                 | `[{ user_id: number, name: string, role: string }, …]`            |
 | GET    | `/api/v1/users/grid-preferences`                     | 내 그리드 설정 조회     | —                                                 | `[{ preference_id: number, grid_name: string, config: JSON }, …]` |
 | POST   | `/api/v1/users/grid-preferences`                     | 내 그리드 설정 저장     | `{ grid_name: string, config: JSON }`             | `{ preference_id: number, grid_name: string, config: JSON }`      |
 | PUT    | `/api/v1/users/grid-preferences/{preference_id}`     | 내 그리드 설정 수정     | `{ config: JSON }`                                | `{ preference_id: number, grid_name: string, config: JSON }`      |
